@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="398" viewBox="0 0 960 398" role="img">
+<title>曦云 C500 芯片整体体系结构</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#52647f"/></marker></defs>
+<rect width="960" height="398" rx="12" fill="#f8fafc"/>
+<g fill="#182640" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="480" y="39" font-size="26" font-weight="700">曦云 C500 芯片整体体系结构</text>
+<rect x="30" y="63" width="736" height="43" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="398" y="90.5" font-size="17">Command Engine · 16 队列</text>
+<path d="M72 106 L72 127" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="128" width="85" height="35" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="72.5" y="151.5" font-size="17">资源管理</text>
+<rect x="30" y="170" width="85" height="75" rx="8" fill="#e5f4f0" stroke="#a3adc1"/>
+<text x="72.5" y="190.5" font-size="17">AP00</text>
+<text x="72.5" y="213.5" font-size="17">…</text>
+<text x="72.5" y="236.5" font-size="17">AP13</text>
+<path d="M72 245 L72 266" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="267" width="85" height="36" rx="8" fill="#f1eafa" stroke="#a3adc1"/>
+<text x="72.5" y="291" font-size="17">L2</text>
+<path d="M165 106 L165 127" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="123" y="128" width="85" height="35" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="165.5" y="151.5" font-size="17">资源管理</text>
+<rect x="123" y="170" width="85" height="75" rx="8" fill="#e5f4f0" stroke="#a3adc1"/>
+<text x="165.5" y="190.5" font-size="17">AP00</text>
+<text x="165.5" y="213.5" font-size="17">…</text>
+<text x="165.5" y="236.5" font-size="17">AP13</text>
+<path d="M165 245 L165 266" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="123" y="267" width="85" height="36" rx="8" fill="#f1eafa" stroke="#a3adc1"/>
+<text x="165.5" y="291" font-size="17">L2</text>
+<path d="M258 106 L258 127" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="216" y="128" width="85" height="35" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="258.5" y="151.5" font-size="17">资源管理</text>
+<rect x="216" y="170" width="85" height="75" rx="8" fill="#e5f4f0" stroke="#a3adc1"/>
+<text x="258.5" y="190.5" font-size="17">AP00</text>
+<text x="258.5" y="213.5" font-size="17">…</text>
+<text x="258.5" y="236.5" font-size="17">AP13</text>
+<path d="M258 245 L258 266" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="216" y="267" width="85" height="36" rx="8" fill="#f1eafa" stroke="#a3adc1"/>
+<text x="258.5" y="291" font-size="17">L2</text>
+<path d="M351 106 L351 127" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="309" y="128" width="85" height="35" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="351.5" y="151.5" font-size="17">资源管理</text>
+<rect x="309" y="170" width="85" height="75" rx="8" fill="#e5f4f0" stroke="#a3adc1"/>
+<text x="351.5" y="190.5" font-size="17">AP00</text>
+<text x="351.5" y="213.5" font-size="17">…</text>
+<text x="351.5" y="236.5" font-size="17">AP13</text>
+<path d="M351 245 L351 266" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="309" y="267" width="85" height="36" rx="8" fill="#f1eafa" stroke="#a3adc1"/>
+<text x="351.5" y="291" font-size="17">L2</text>
+<path d="M444 106 L444 127" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="402" y="128" width="85" height="35" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="444.5" y="151.5" font-size="17">资源管理</text>
+<rect x="402" y="170" width="85" height="75" rx="8" fill="#e5f4f0" stroke="#a3adc1"/>
+<text x="444.5" y="190.5" font-size="17">AP00</text>
+<text x="444.5" y="213.5" font-size="17">…</text>
+<text x="444.5" y="236.5" font-size="17">AP13</text>
+<path d="M444 245 L444 266" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="402" y="267" width="85" height="36" rx="8" fill="#f1eafa" stroke="#a3adc1"/>
+<text x="444.5" y="291" font-size="17">L2</text>
+<path d="M537 106 L537 127" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="495" y="128" width="85" height="35" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="537.5" y="151.5" font-size="17">资源管理</text>
+<rect x="495" y="170" width="85" height="75" rx="8" fill="#e5f4f0" stroke="#a3adc1"/>
+<text x="537.5" y="190.5" font-size="17">AP00</text>
+<text x="537.5" y="213.5" font-size="17">…</text>
+<text x="537.5" y="236.5" font-size="17">AP13</text>
+<path d="M537 245 L537 266" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="495" y="267" width="85" height="36" rx="8" fill="#f1eafa" stroke="#a3adc1"/>
+<text x="537.5" y="291" font-size="17">L2</text>
+<path d="M630 106 L630 127" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="588" y="128" width="85" height="35" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="630.5" y="151.5" font-size="17">资源管理</text>
+<rect x="588" y="170" width="85" height="75" rx="8" fill="#e5f4f0" stroke="#a3adc1"/>
+<text x="630.5" y="190.5" font-size="17">AP00</text>
+<text x="630.5" y="213.5" font-size="17">…</text>
+<text x="630.5" y="236.5" font-size="17">AP13</text>
+<path d="M630 245 L630 266" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="588" y="267" width="85" height="36" rx="8" fill="#f1eafa" stroke="#a3adc1"/>
+<text x="630.5" y="291" font-size="17">L2</text>
+<path d="M723 106 L723 127" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="681" y="128" width="85" height="35" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="723.5" y="151.5" font-size="17">资源管理</text>
+<rect x="681" y="170" width="85" height="75" rx="8" fill="#e5f4f0" stroke="#a3adc1"/>
+<text x="723.5" y="190.5" font-size="17">AP00</text>
+<text x="723.5" y="213.5" font-size="17">…</text>
+<text x="723.5" y="236.5" font-size="17">AP13</text>
+<path d="M723 245 L723 266" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="681" y="267" width="85" height="36" rx="8" fill="#f1eafa" stroke="#a3adc1"/>
+<text x="723.5" y="291" font-size="17">L2</text>
+<rect x="782" y="128" width="148" height="49" rx="8" fill="#fff1dc" stroke="#a3adc1"/>
+<text x="856" y="158.5" font-size="17">Video Enc</text>
+<rect x="782" y="187" width="148" height="49" rx="8" fill="#fff1dc" stroke="#a3adc1"/>
+<text x="856" y="217.5" font-size="17">Video Dec</text>
+<rect x="782" y="246" width="148" height="49" rx="8" fill="#fff1dc" stroke="#a3adc1"/>
+<text x="856" y="276.5" font-size="17">DMA 5Q</text>
+<rect x="30" y="325" width="290" height="46" rx="8" fill="#fff1dc" stroke="#a3adc1"/>
+<text x="175" y="354" font-size="17">PCIe 5.0</text>
+<rect x="335" y="325" width="290" height="46" rx="8" fill="#fff1dc" stroke="#a3adc1"/>
+<text x="480" y="354" font-size="17">MetaXLink（多路）</text>
+<rect x="640" y="325" width="290" height="46" rx="8" fill="#fff1dc" stroke="#a3adc1"/>
+<text x="785" y="354" font-size="17">HBM2E（4 路）</text>
+</g>
+</svg>

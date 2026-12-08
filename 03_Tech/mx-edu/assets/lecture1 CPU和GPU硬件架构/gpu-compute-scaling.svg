@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="413" viewBox="0 0 960 413" role="img">
+<title>GPU 算力扩展的四种手段</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#52647f"/></marker></defs>
+<rect width="960" height="413" rx="12" fill="#f8fafc"/>
+<g fill="#182640" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="480" y="39" font-size="26" font-weight="700">GPU 算力扩展的四种手段</text>
+<rect x="30" y="66" width="216" height="74" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="138" y="97.5" font-size="17">工艺制程</text>
+<text x="138" y="120.5" font-size="17">32nm Planar → 5nm FinFET</text>
+<rect x="258" y="66" width="216" height="74" rx="8" fill="#e5f4f0" stroke="#a3adc1"/>
+<text x="366" y="97.5" font-size="17">面向 AI 的架构</text>
+<text x="366" y="120.5" font-size="17">大缓存与高带宽内存</text>
+<rect x="486" y="66" width="216" height="74" rx="8" fill="#f1eafa" stroke="#a3adc1"/>
+<text x="594" y="97.5" font-size="17">领域专用加速</text>
+<text x="594" y="120.5" font-size="17">P100 → A100 Tensor Core</text>
+<rect x="714" y="66" width="216" height="74" rx="8" fill="#fff1dc" stroke="#a3adc1"/>
+<text x="822" y="97.5" font-size="17">高带宽 GPU 互联</text>
+<text x="822" y="120.5" font-size="17">Scale-up 与 Scale-out</text>
+<text x="480" y="187" font-size="21" font-weight="700">课件标注的算力增长节点</text>
+<rect x="65" y="217" width="238" height="66" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="184" y="244.5" font-size="17">M40</text>
+<text x="184" y="267.5" font-size="17">6.84</text>
+<rect x="361" y="217" width="238" height="66" rx="8" fill="#e5f4f0" stroke="#a3adc1"/>
+<text x="480" y="244.5" font-size="17">V100</text>
+<text x="480" y="267.5" font-size="17">1248</text>
+<rect x="657" y="217" width="238" height="66" rx="8" fill="#f1eafa" stroke="#a3adc1"/>
+<text x="776" y="244.5" font-size="17">H100</text>
+<text x="776" y="267.5" font-size="17">4000</text>
+<path d="M304 250 L360 250" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M600 250 L656 250" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="65" y="309" width="830" height="51" rx="8" fill="#fff1dc" stroke="#a3adc1"/>
+<text x="480" y="340.5" font-size="17">工艺制程 → 架构创新 → 面向大模型训练的专用设计</text>
+<text x="480" y="391" font-size="15">数值沿用课件标注，节点间距仅作示意</text>
+</g>
+</svg>

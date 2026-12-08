@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="428" viewBox="0 0 960 428" role="img">
+<title>沐曦 GPU 芯片架构</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#52647f"/></marker></defs>
+<rect width="960" height="428" rx="12" fill="#f8fafc"/>
+<g fill="#182640" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="480" y="39" font-size="26" font-weight="700">沐曦 GPU 芯片架构</text>
+<rect x="32" y="66" width="216" height="45" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="140" y="94.5" font-size="17">PCIe 5.0</text>
+<rect x="262" y="66" width="666" height="45" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="595" y="94.5" font-size="17">MetaXLink</text>
+<rect x="257" y="126" width="446" height="39" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="480" y="151.5" font-size="17">High Speed Fabric</text>
+<path d="M480 165 L480 176" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="257" y="177" width="446" height="45" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="480" y="205.5" font-size="17">Command Engine</text>
+<path d="M480 222 L480 233" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="257" y="234" width="446" height="45" rx="8" fill="#e5f4f0" stroke="#a3adc1"/>
+<text x="480" y="262.5" font-size="17">AP 阵列</text>
+<path d="M480 279 L480 290" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="257" y="291" width="446" height="45" rx="8" fill="#fff1dc" stroke="#a3adc1"/>
+<text x="480" y="319.5" font-size="17">L2 Cache</text>
+<rect x="32" y="234" width="202" height="102" rx="8" fill="#f1eafa" stroke="#a3adc1"/>
+<text x="133" y="279.5" font-size="17">HBM PHY</text>
+<text x="133" y="302.5" font-size="17">Controller</text>
+<rect x="726" y="234" width="202" height="102" rx="8" fill="#f1eafa" stroke="#a3adc1"/>
+<text x="827" y="279.5" font-size="17">Controller</text>
+<text x="827" y="302.5" font-size="17">HBM PHY</text>
+<path d="M257 313 L234 313" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M703 313 L726 313" fill="none" stroke="#52647f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="32" y="357" width="280" height="47" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="172" y="386.5" font-size="17">Media Engine</text>
+<rect x="340" y="357" width="280" height="47" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="480" y="386.5" font-size="17">DMA</text>
+<rect x="648" y="357" width="280" height="47" rx="8" fill="#e9eefb" stroke="#a3adc1"/>
+<text x="788" y="386.5" font-size="17">MetaXLink</text>
+</g>
+</svg>

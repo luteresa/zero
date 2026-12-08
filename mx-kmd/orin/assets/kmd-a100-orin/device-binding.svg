@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" role="img" aria-labelledby="title desc">
+  <title id="title">A100 与 Orin 的驱动绑定</title>
+  <desc id="desc">A100 读取 PCIe 配置空间，通过厂商和类别匹配。Orin 解析设备树，通过 compatible 匹配。两条路径都调用 probe 完成设备初始化和绑定。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#48647d"/></marker>
+  </defs>
+  <rect width="960" height="310" rx="16" fill="#f3f7fa"/>
+  <g fill="#17324c" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="18" text-anchor="middle">
+    <g font-weight="700"><text x="216" y="113">A100 / PCIe</text><text x="216" y="206">Orin / platform</text></g>
+    <g fill="#fff" stroke="#6d8aa4">
+      <rect x="300" y="76" width="215" height="62" rx="10"/><rect x="576" y="76" width="220" height="62" rx="10"/>
+      <rect x="300" y="169" width="215" height="62" rx="10"/><rect x="576" y="169" width="220" height="62" rx="10"/>
+    </g>
+    <text x="407" y="113">读取 PCIe 配置空间</text><text x="686" y="113">按厂商和类别匹配</text>
+    <text x="407" y="206">解析设备树节点</text><text x="686" y="206">按 compatible 匹配</text>
+    <g fill="none" stroke="#48647d" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M529 107H562"/><path d="M529 200H562"/>
+    </g>
+    <text x="480" y="273">匹配成功 → 调用 probe → 初始化成功后绑定</text>
+  </g>
+</svg>
