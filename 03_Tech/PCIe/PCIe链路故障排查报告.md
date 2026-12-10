@@ -89,13 +89,13 @@ Orin 公版开发板**没有**类似「沐曦 PCIe 全局复位」那样的本�
 
 ### 2.2 EP 侧（`141a0000.pcie-ep`）
 
-| 寄存器 | 地址 | 健康值 | 故障值 | 解读 |
-|---|---|---|---|---|
-| APPL_CTRL | `0x141a0004` | `0x009490E0` | — | bit7 `LTSSM_EN=1`，EP 链路引擎已使能 |
-| APPL_LINK_STATUS | `0x141a00cc` | — | `0x00000002` | `RDLH_LINK_UP`（bit0）= **0**，数据链路层未建立 |
-| APPL_DEBUG | `0x141a00d0` | — | `0x00002000` | LTSSM 状态 = **Detect.Quiet** |
-| PERST# GPIO 电平 | `gpiochip0 line 153` | 高（已释放） | 高（已释放） | **两种场景电平相同** |
-| PERST# 中断计数 | `tegra_pcie_5_pex_rst_irq` | 2 | **0** | 故障场景下**没有任何边沿** |
+| 寄存器              | 地址                         | 健康值          | 故障值          | 解读                                   |
+| ---------------- | -------------------------- | ------------ | ------------ | ------------------------------------ |
+| APPL_CTRL        | `0x141a0004`               | `0x009490E0` | —            | bit7 `LTSSM_EN=1`，EP 链路引擎已使能         |
+| APPL_LINK_STATUS | `0x141a00cc`               | —            | `0x00000002` | `RDLH_LINK_UP`（bit0）= **0**，数据链路层未建立 |
+| APPL_DEBUG       | `0x141a00d0`               | —            | `0x00002000` | LTSSM 状态 = **Detect.Quiet**          |
+| PERST# GPIO 电平   | `gpiochip0 line 153`       | 高（已释放）       | 高（已释放）       | **两种场景电平相同**                         |
+| PERST# 中断计数      | `tegra_pcie_5_pex_rst_irq` | 2            | **0**        | 故障场景下**没有任何边沿**                      |
 
 ### 2.3 两侧并排：问题定在哪一层
 
@@ -617,3 +617,10 @@ cat /sys/module/pcie_tegra194/notes/.note.gnu.build-id | xxd | head -1
 ---
 
 *本报告基于 2026-12-04 的实测数据整理，所有寄存器值均来自现场读取，未做推测性填充。方案 ① 的有效性前提已在 §5.2 中明确标注为"待确认项"。*
+
+
+# pcie调试方法：
+1.测试X86和ORIN通信正常:0000:02:00.0为orin的bdf，对应值`10de:229a`
+```shell
+sudo setpci -s 0000:02:00.0 VENDOR_ID DEVICE_ID
+```
